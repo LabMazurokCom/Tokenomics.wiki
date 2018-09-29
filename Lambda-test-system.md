@@ -21,7 +21,7 @@
 
 Получение пользователя из базы по ключу.
 
-**RegisterController**
+**RegisterController.java**
 Spring-Controller, отвечающий за обработку запросов на регистрацию: "/registration"
 
 `public String viewRegistration(Map<String, Object> model)`
@@ -32,7 +32,7 @@ Spring-Controller, отвечающий за обработку запросов
 
 Обрабатывает запрос, отправленный методом `POST`, регистрирует пользователя в базе, вызывается при отправке формы регистрации.
 
-**RestRequestsController**
+**RestRequestsController.java**
 
 Контроллер, отвечающий на REST-запросы.
 
